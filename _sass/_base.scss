@@ -100,6 +100,12 @@ blockquote {
       align-items: center;
     }
   }
+
+  // Bootstrap makes list items white, which is unreadable in dark mode.
+  .list-group-item {
+    background-color: inherit;
+    border-color: var(--global-divider-color);
+  }
 }
 
 // Citation
