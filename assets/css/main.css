@@ -183,6 +183,10 @@ blockquote {
   display: flex;
   align-items: center;
 }
+.card .list-group-item {
+  background-color: inherit;
+  border-color: var(--global-divider-color);
+}
 
 .citation,
 .citation-number {
